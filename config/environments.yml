@@ -1,0 +1,5 @@
+# Workspace IDs are filled in after the workspaces are created.
+environments:
+  dev:  { workspace_name: absli-analytics-dev,  workspace_id: "" }
+  test: { workspace_name: absli-analytics-test, workspace_id: "" }
+  prod: { workspace_name: absli-analytics-prod, workspace_id: "" }
