@@ -1,0 +1,125 @@
+{
+  "project": "absli-fabric-analytics",
+  "version": "1.0",
+  "source_type": "synthetic_csv",
+  "default_load_type": "full",
+  "tables": [
+    {
+      "table_name": "dim_customer",
+      "domain": "sales",
+      "file_name": "dim_customer.csv",
+      "primary_key": [
+        "customer_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_product",
+      "domain": "inventory",
+      "file_name": "dim_product.csv",
+      "primary_key": [
+        "product_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_supplier",
+      "domain": "procurement",
+      "file_name": "dim_supplier.csv",
+      "primary_key": [
+        "supplier_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_employee",
+      "domain": "hr",
+      "file_name": "dim_employee.csv",
+      "primary_key": [
+        "employee_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_warehouse",
+      "domain": "inventory",
+      "file_name": "dim_warehouse.csv",
+      "primary_key": [
+        "warehouse_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_department",
+      "domain": "hr",
+      "file_name": "dim_department.csv",
+      "primary_key": [
+        "department_id"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "dim_date",
+      "domain": "shared",
+      "file_name": "dim_date.csv",
+      "primary_key": [
+        "date_key"
+      ],
+      "load_type": "full"
+    },
+    {
+      "table_name": "fact_sales",
+      "domain": "sales",
+      "file_name": "fact_sales.csv",
+      "primary_key": [
+        "sale_id"
+      ],
+      "load_type": "incremental"
+    },
+    {
+      "table_name": "fact_purchase",
+      "domain": "procurement",
+      "file_name": "fact_purchase.csv",
+      "primary_key": [
+        "purchase_id"
+      ],
+      "load_type": "incremental"
+    },
+    {
+      "table_name": "fact_inventory_snapshot",
+      "domain": "inventory",
+      "file_name": "fact_inventory_snapshot.csv",
+      "primary_key": [
+        "snapshot_id"
+      ],
+      "load_type": "incremental"
+    },
+    {
+      "table_name": "fact_payment",
+      "domain": "finance",
+      "file_name": "fact_payment.csv",
+      "primary_key": [
+        "payment_id"
+      ],
+      "load_type": "incremental"
+    },
+    {
+      "table_name": "fact_shipment",
+      "domain": "supply_chain",
+      "file_name": "fact_shipment.csv",
+      "primary_key": [
+        "shipment_id"
+      ],
+      "load_type": "incremental"
+    },
+    {
+      "table_name": "fact_finance_transaction",
+      "domain": "finance",
+      "file_name": "fact_finance_transaction.csv",
+      "primary_key": [
+        "finance_transaction_id"
+      ],
+      "load_type": "incremental"
+    }
+  ]
+}

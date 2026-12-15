@@ -1,0 +1,8 @@
+{
+  "environment": "dev",
+  "workspace_name": "ABSLI-Fabric-DEV",
+  "lakehouse_bronze": "lh_bronze",
+  "lakehouse_silver": "lh_silver",
+  "warehouse_gold": "wh_gold",
+  "source_folder": "data/generated"
+}

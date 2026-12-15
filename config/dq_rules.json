@@ -1,0 +1,64 @@
+{
+  "rules": [
+    {
+      "id": "DQ001",
+      "table": "fact_sales",
+      "column": "sale_id",
+      "rule": "not_null_and_unique"
+    },
+    {
+      "id": "DQ002",
+      "table": "fact_sales",
+      "column": "customer_id",
+      "rule": "foreign_key_exists",
+      "reference": "dim_customer.customer_id"
+    },
+    {
+      "id": "DQ003",
+      "table": "fact_sales",
+      "column": "product_id",
+      "rule": "foreign_key_exists",
+      "reference": "dim_product.product_id"
+    },
+    {
+      "id": "DQ004",
+      "table": "fact_sales",
+      "column": "net_amount",
+      "rule": "non_negative"
+    },
+    {
+      "id": "DQ005",
+      "table": "fact_purchase",
+      "column": "supplier_id",
+      "rule": "foreign_key_exists",
+      "reference": "dim_supplier.supplier_id"
+    },
+    {
+      "id": "DQ006",
+      "table": "fact_inventory_snapshot",
+      "column": "closing_qty",
+      "rule": "non_negative"
+    },
+    {
+      "id": "DQ007",
+      "table": "fact_payment",
+      "column": "sale_id",
+      "rule": "foreign_key_exists",
+      "reference": "fact_sales.sale_id"
+    },
+    {
+      "id": "DQ008",
+      "table": "fact_shipment",
+      "column": "sale_id",
+      "rule": "foreign_key_exists",
+      "reference": "fact_sales.sale_id"
+    },
+    {
+      "id": "DQ009",
+      "table": "fact_finance_transaction",
+      "column": "department_id",
+      "rule": "foreign_key_exists",
+      "reference": "dim_department.department_id"
+    }
+  ]
+}
